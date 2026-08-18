@@ -7,5 +7,5 @@ Welcome to the WORLD-NET wiki!
 <br>T:+1 646 810 8689
 <br>F:+1 646 810 8755
 <br>228 Park Ave S,PMB70458,
-<br>New York,10003,NY  
+<br>New York,10003,NY
 <br>UNITED STATES
