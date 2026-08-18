@@ -1,4 +1,4 @@
-Welcome to the World Net Group Ltd.(WNG)wiki!
+Welcome to the World Net Group Ltd.(WNG) wiki!
 
 ****World Net Group Ltd.
 <br>世界网集团有限公司****
